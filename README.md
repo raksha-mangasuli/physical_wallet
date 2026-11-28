@@ -1,4 +1,4 @@
-# Cash Wallet
+# Physical Wallet
 
 Your money shown as real euro notes and coins, so spending feels like handling cash.
 MVP: euro only, sample data only, everything saved in the browser (localStorage). No bank connection, no backend.

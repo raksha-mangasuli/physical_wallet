@@ -1,6 +1,6 @@
 {
-  "name": "Cash Wallet",
-  "short_name": "Cash Wallet",
+  "name": "Physical Wallet",
+  "short_name": "Physical Wallet",
   "description": "See your money as real notes and coins.",
   "start_url": "./",
   "scope": "./",
